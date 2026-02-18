@@ -1,0 +1,22 @@
+name = "ama-zero"
+account_id = "516d0a360ccdea88dd79e9cf5d2bc3aa"
+
+[vars]
+ENVIRONMENT = "production"
+BASE_URL = "https://zero.muslimadvancement.org"
+
+
+# 如果不使用自定义域名，将下面的代码注释掉
+[[routes]]
+pattern = "as.al"
+custom_domain = true
+
+[[r2_buckets]]
+binding = 'BUCKET'
+bucket_name = "pastebin"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "pastebin"
+database_id = "abe35edb-7851-4efc-9e5b-8a4ca2d1424b"
+migrations_dir = "./drizzle"
